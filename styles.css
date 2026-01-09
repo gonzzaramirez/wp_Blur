@@ -1,0 +1,12 @@
+/* Esta clase se aplicará al selector que tú elijas */
+.wa-blur-target {
+    filter: blur(10px) !important;
+    transition: filter 0.3s ease;
+    opacity: 0.8;
+}
+
+/* Para poder leer cuando pasas el mouse */
+.wa-blur-target:hover {
+    filter: blur(0px) !important;
+    opacity: 1;
+}

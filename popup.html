@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <style>
+        body {
+            width: 300px;
+            padding: 15px;
+            font-family: sans-serif;
+        }
+
+        h3 {
+            margin-top: 0;
+            color: #333;
+        }
+
+        textarea {
+            width: 100%;
+            height: 80px;
+            margin-bottom: 10px;
+            font-family: monospace;
+            font-size: 11px;
+        }
+
+        button {
+            width: 100%;
+            padding: 8px;
+            background: #25D366;
+            color: white;
+            border: none;
+            cursor: pointer;
+            font-weight: bold;
+            border-radius: 4px;
+        }
+
+        button:hover {
+            background: #128C7E;
+        }
+
+        #status {
+            margin-top: 10px;
+            font-size: 12px;
+            color: green;
+            display: none;
+        }
+    </style>
+</head>
+
+<body>
+    <h3>Configurar Blur</h3>
+    <p style="font-size:12px; color:#666;">Pega aquí el selector del elemento:</p>
+    <textarea id="selectorInput" placeholder="Ej: #app > div..."></textarea>
+    <button id="applyBtn">Aplicar y Guardar</button>
+    <div id="status">¡Aplicado correctamente!</div>
+
+    <script src="popup.js"></script>
+</body>
+
+</html>
